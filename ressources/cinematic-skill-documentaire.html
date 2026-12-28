@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SRZVQ1WGD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-0SRZVQ1WGD');
+  </script>
+  <meta charset="UTF-8" />
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1713977213196523');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1713977213196523&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faire un documentaire avec Cinematic Skill – AutomationBoost</title>
+  <meta name="description" content="Installer Cinematic Skill (MIT), le prompt exact d'un reportage vertical sur l'histoire de l'IA, les validations à faire et les pièges rencontrés." />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20260717n" />
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <style>
+    .res-page { padding: 120px 0 80px; }
+    .breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 32px; }
+    .breadcrumb a { color: var(--gold); text-decoration: none; }
+    .breadcrumb span { margin: 0 8px; }
+    .page-badge { display:inline-flex;align-items:center;gap:6px;background:rgba(234,179,8,0.12);border:1px solid rgba(234,179,8,0.25);color:var(--gold);font-size:11px;font-weight:700;padding:4px 12px;border-radius:4px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px; }
+    .page-title { font-size:clamp(1.8rem,4vw,2.8rem);font-family:'Sora',sans-serif;font-weight:900;margin-bottom:16px;line-height:1.2; }
+    .page-title span { color:var(--gold); }
+    .page-meta { display:flex;align-items:center;gap:16px;font-size:13px;color:var(--text-muted);margin-bottom:48px; }
+    .divider { width:60px;height:2px;background:var(--gold);margin:40px 0; }
+    .content-block { max-width:720px; }
+    .content-block h2 { font-family:'Sora',sans-serif;font-size:1.2rem;font-weight:700;color:var(--text);margin:40px 0 16px; }
+    .content-block p { color:var(--text-light);line-height:1.8;margin-bottom:16px; }
+    .content-block ul { color:var(--text-light);line-height:1.9;padding-left:20px;margin-bottom:16px; }
+    .content-block ul li { margin-bottom:6px; }
+    .tip-box { background:var(--bg-card);border:1px solid rgba(234,179,8,0.2);border-left:3px solid var(--gold);border-radius:var(--radius);padding:20px 24px;margin:24px 0; }
+    .tip-box .tip-label { font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px; }
+    .tip-box p { color:var(--text-light);margin:0;font-size:15px; }
+    .code-block { background:#0a0a0a;border:1px solid var(--border);border-radius:var(--radius);padding:16px 20px;font-family:monospace;font-size:14px;color:#a3e635;margin:16px 0;overflow-x:auto; }
+    .source-cta { display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#000;font-family:'Sora',sans-serif;font-size:13px;font-weight:700;padding:14px 28px;border-radius:var(--radius);text-decoration:none;margin-top:40px;transition:all .2s; }
+    .source-cta:hover { background:var(--gold-dark);transform:translateY(-2px); }
+    .nav-back { display:inline-flex;align-items:center;gap:8px;color:var(--text-muted);font-size:14px;text-decoration:none;margin-top:60px;transition:color .2s; }
+    .nav-back:hover { color:var(--gold); }
+  
+    /* Lisibilité lecture longue : Sora (chargée) au lieu d'Orbitron/Rajdhani (jamais chargées) */
+    .page-title, .content-block h2, .content-block h3,
+    article.article-body h2, article.article-body h3 { font-family:'Sora',sans-serif; }
+    .content-block p, .content-block li,
+    article.article-body p, article.article-body li { font-size:17px; line-height:1.75; }
+  </style>
+</head>
+<body>
+<nav id="navbar">
+  <div class="nav-pill">
+    <a href="../" class="logo">
+      <div class="logo-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <span class="logo-text">Automation<span>Boost</span></span>
+    </a>
+    <div class="nav-desktop">
+      <a href="../ressources.html" class="nav-link-slide"><span>Ressources</span><span>Ressources</span></a>
+      <a href="../blog.html" class="nav-link-slide"><span>Blog IA</span><span>Blog IA</span></a>
+      <a href="../skills.html" class="nav-link-slide"><span>Skills</span><span>Skills</span></a>
+      <a href="https://videoboost.automatisationboost.com/vente.html" class="nav-link-slide"><span>ShortForge</span><span>ShortForge</span></a>
+      <a href="../formation.html" class="nav-formation">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        Formation
+      </a>
+    </div>
+    <a href="/#contact" class="nav-cta">Audit gratuit →</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-menu-inner">
+    <a href="../ressources.html" class="mob-link">Ressources</a>
+    <a href="../blog.html" class="mob-link">Blog IA</a>
+    <a href="../skills.html" class="mob-link mob-link--gold">Skills Claude</a>
+    <a href="https://videoboost.automatisationboost.com/vente.html" class="mob-link mob-link--gold">ShortForge</a>
+    <a href="../formation.html" class="mob-link mob-link--gold">Formation</a>
+    <a href="/#contact" class="mob-link">Audit gratuit</a>
+  </nav>
+</div>
+
+<section class="res-page">
+  <div class="container">
+    <div class="breadcrumb"><a href="../ressources.html">Ressources</a><span>/</span>Cinematic Skill – documentaire</div>
+    <div class="page-badge">▶ Vidéo · 1m 12s</div>
+    <h1 class="page-title">Faire un <span>documentaire par code</span> avec Cinematic Skill</h1>
+    <div class="page-meta"><span>Claude Code</span><span>·</span><span>Vidéo</span><span>·</span><span>Niveau intermédiaire</span></div>
+    <div class="content-block">
+      <p>Cinematic Skill est un skill pour agent de code : tu demandes un documentaire, ton agent écrit le script, cherche des images libres, cale une caméra sur la voix et dessine chaque image par code (Python, Skia). Aucune vidéo générée. Il a été créé par exploraX (Moh4696 sur GitHub) sous licence MIT.</p>
+
+      <h2>1. Installation</h2>
+      <p>Il faut Python 3.9 ou plus, ffmpeg, et Node 22.20 ou plus pour l'installeur.</p>
+      <div class="code-block" style="white-space:pre-wrap">npx skills add Moh4696/cinematic-skill</div>
+      <p>Puis les paquets Python, dans un environnement virtuel :</p>
+      <div class="code-block" style="white-space:pre-wrap">python3 -m venv .venv &amp;&amp; . .venv/bin/activate
+pip install skia-python numpy pillow scipy</div>
+      <p>Vérifie la machine avec le script fourni (adapte le chemin du dossier du skill) :</p>
+      <div class="code-block" style="white-space:pre-wrap">python3 .claude/skills/cinematic-film/scripts/check_setup.py</div>
+
+      <h2>2. Le prompt exact</h2>
+      <p>C'est celui affiché à la fin de la vidéo, mot pour mot :</p>
+      <div class="code-block" style="white-space:pre-wrap">Fais un reportage vertical de moins de 90 secondes sur l&#x27;histoire de l&#x27;intelligence artificielle, de Turing à Claude, en français.</div>
+
+      <h2>3. Les validations à faire</h2>
+      <p>Le skill s'arrête à quatre étapes et attend ton accord. Ne les saute pas, même si ton agent peut avancer seul.</p>
+      <ul>
+        <li><strong>Le tableau des scènes</strong> (beats.md), faits compris : vérifie chaque date dans une source.</li>
+        <li><strong>Le look</strong> : une capture par phrase. Regarde-les toutes : texte lisible, sujet éclairé, aucun plan vide.</li>
+        <li><strong>Le brouillon de 30 secondes</strong> : rythme et mouvements de caméra.</li>
+        <li><strong>Les images et la voix</strong> : licence de chaque image dans credits.md, et écoute de chaque phrase.</li>
+      </ul>
+
+      <h2>4. La chaîne de rendu</h2>
+      <p>Une fois script.json et scene.py écrits par l'agent, dans le dossier du projet (ici S est le dossier scripts du skill) :</p>
+      <div class="code-block" style="white-space:pre-wrap">python3 $S/split_takes.py --project .
+python3 $S/build_narration.py --project .
+python3 $S/prep_assets.py --project .
+python3 $S/get_fonts.py --project .
+python3 $S/render.py --project . --cues
+python3 $S/build_sfx.py --project .
+python3 $S/mix_soundtrack.py --project .
+python3 $S/render.py --project . --size 1080x1920 --out out/clean.mp4 --audio audio/mix.m4a
+python3 $S/burn_captions.py --project . --video out/clean.mp4 --audio audio/mix.m4a --style highlighter --out out/final.mp4</div>
+
+      <h2>5. Vérifier les licences</h2>
+      <ul>
+        <li>Le skill : MIT. Garde le fichier LICENSE si tu le redistribues.</li>
+        <li>Les images : le script fetch_commons.py note licence et auteur et refuse les fichiers non libres. Contrôle quand même chaque ligne de credits.md.</li>
+        <li>CC BY demande de citer l'auteur ; CC BY-SA demande en plus de partager les adaptations de l'image sous la même licence. Mets les crédits dans la description de ta publication.</li>
+        <li>Un logo libre de droits d'auteur reste une marque déposée.</li>
+        <li>Les polices : Bebas Neue (SIL OFL) et Homemade Apple (Apache 2.0).</li>
+      </ul>
+
+      <h2>6. Les pièges rencontrés</h2>
+      <div class="tip-box"><div class="tip-label">Vertical</div><p>Le skill est pensé en 16:9. En 1080x1920, dis-le dès le départ : le cadre couvre 3840 x 6826 unités au zoom 1, et les sous-titres par défaut sont petits et peuvent déborder. Ton agent doit les agrandir et réduire les lignes trop longues.</p></div>
+      <div class="tip-box"><div class="tip-label">Linux</div><p>Si l'import de skia échoue avec libEGL.so.1, installe les bibliothèques : apt-get install -y libegl1 libgl1.</p></div>
+      <div class="tip-box"><div class="tip-label">Wikimedia</div><p>Depuis un serveur partagé, Wikimedia Commons peut répondre HTTP 429. Télécharge un fichier à la fois et attends entre deux essais.</p></div>
+      <div class="tip-box"><div class="tip-label">Voix</div><p>Une voix de synthèse abîme les sigles, les noms anglais et les dates. Écris-les comme on les prononce dans le champ spoken, puis fais retranscrire chaque clip pour vérifier.</p></div>
+
+      <h2>Résultat attendu</h2>
+      <p>Un MP4 1080x1920 avec voix, bruitages et sous-titres. Un changement de script ou de voix recale tout le film, sans retoucher la scène.</p>
+      <a href="https://github.com/Moh4696/cinematic-skill" target="_blank" rel="noopener" class="source-cta">▶ Le dépôt du skill (MIT)</a>
+    </div>
+    <a href="../ressources.html" class="nav-back">← Retour aux ressources</a>
+  </div>
+</section>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 20));
+</script>
+<script src="/assets/js/email-valide.js?v=20261007a" defer></script>
+<script src="../assets/js/lead-popup.js?v=20261007a" defer></script>
+<script src="../assets/js/nav.js" defer></script>
+<script src="/assets/js/theme.js?v=20260717n" defer></script>
+</body>
+</html>
