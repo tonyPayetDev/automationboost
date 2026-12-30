@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SRZVQ1WGD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-0SRZVQ1WGD');
+  </script>
+  <meta charset="UTF-8" />
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1713977213196523');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1713977213196523&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12 mots de rendu 3D à donner à Claude – AutomationBoost</title>
+  <meta name="description" content="Les 12 prompts Three.js prêts à coller pour passer d’une scène 3D plate à une image crédible, avec l’équivalent Blender et le coût de chaque effet." />
+  <link rel="stylesheet" href="../assets/css/style.css?v=20260717n" />
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <style>
+    .res-page { padding: 120px 0 80px; }
+    .breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 32px; }
+    .breadcrumb a { color: var(--gold); text-decoration: none; }
+    .breadcrumb span { margin: 0 8px; }
+    .page-badge { display:inline-flex;align-items:center;gap:6px;background:rgba(234,179,8,0.12);border:1px solid rgba(234,179,8,0.25);color:var(--gold);font-size:11px;font-weight:700;padding:4px 12px;border-radius:4px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px; }
+    .page-title { font-size:clamp(1.8rem,4vw,2.8rem);font-family:'Sora',sans-serif;font-weight:900;margin-bottom:16px;line-height:1.2; }
+    .page-title span { color:var(--gold); }
+    .page-meta { display:flex;align-items:center;gap:16px;font-size:13px;color:var(--text-muted);margin-bottom:48px; }
+    .divider { width:60px;height:2px;background:var(--gold);margin:40px 0; }
+    .content-block { max-width:720px; }
+    .content-block h2 { font-family:'Sora',sans-serif;font-size:1.2rem;font-weight:700;color:var(--text);margin:40px 0 16px; }
+    .content-block p { color:var(--text-light);line-height:1.8;margin-bottom:16px; }
+    .content-block ul { color:var(--text-light);line-height:1.9;padding-left:20px;margin-bottom:16px; }
+    .content-block ul li { margin-bottom:6px; }
+    .tip-box { background:var(--bg-card);border:1px solid rgba(234,179,8,0.2);border-left:3px solid var(--gold);border-radius:var(--radius);padding:20px 24px;margin:24px 0; }
+    .tip-box .tip-label { font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px; }
+    .tip-box p { color:var(--text-light);margin:0;font-size:15px; }
+    .code-block { background:#0a0a0a;border:1px solid var(--border);border-radius:var(--radius);padding:16px 20px;font-family:monospace;font-size:14px;color:#a3e635;margin:16px 0;overflow-x:auto; }
+    .source-cta { display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#000;font-family:'Sora',sans-serif;font-size:13px;font-weight:700;padding:14px 28px;border-radius:var(--radius);text-decoration:none;margin-top:40px;transition:all .2s; }
+    .source-cta:hover { background:var(--gold-dark);transform:translateY(-2px); }
+    .nav-back { display:inline-flex;align-items:center;gap:8px;color:var(--text-muted);font-size:14px;text-decoration:none;margin-top:60px;transition:color .2s; }
+    .nav-back:hover { color:var(--gold); }
+  
+    /* Lisibilité lecture longue : Sora (chargée) au lieu d'Orbitron/Rajdhani (jamais chargées) */
+    .page-title, .content-block h2, .content-block h3,
+    article.article-body h2, article.article-body h3 { font-family:'Sora',sans-serif; }
+    .content-block p, .content-block li,
+    article.article-body p, article.article-body li { font-size:17px; line-height:1.75; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "12 mots de rendu 3D à donner à Claude",
+    "description": "Les 12 prompts Three.js prêts à coller pour passer d’une scène 3D plate à une image crédible, avec l’équivalent Blender et le coût de chaque effet.",
+    "url": "https://automatisationboost.com/ressources/12-mots-rendu-3d-claude.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://automatisationboost.com/ressources/12-mots-rendu-3d-claude.html"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "AutomationBoost",
+      "url": "https://automatisationboost.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AutomationBoost",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://automatisationboost.com/assets/images/logo.svg"
+      }
+    },
+    "isAccessibleForFree": false,
+    "hasPart": {
+      "@type": "WebPageElement",
+      "isAccessibleForFree": false,
+      "cssSelector": ".content-block"
+    }
+  }
+  </script>
+</head>
+<body>
+<nav id="navbar">
+  <div class="nav-pill">
+    <a href="../" class="logo">
+      <div class="logo-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <span class="logo-text">Automation<span>Boost</span></span>
+    </a>
+    <div class="nav-desktop">
+      <a href="../ressources.html" class="nav-link-slide"><span>Ressources</span><span>Ressources</span></a>
+      <a href="../blog.html" class="nav-link-slide"><span>Blog IA</span><span>Blog IA</span></a>
+      <a href="../skills.html" class="nav-link-slide"><span>Skills</span><span>Skills</span></a>
+      <a href="https://videoboost.automatisationboost.com/vente.html" class="nav-link-slide"><span>ShortForge</span><span>ShortForge</span></a>
+      <a href="../formation.html" class="nav-formation">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        Formation
+      </a>
+    </div>
+    <a href="/#contact" class="nav-cta">Audit gratuit →</a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-menu-inner">
+    <a href="../ressources.html" class="mob-link">Ressources</a>
+    <a href="../blog.html" class="mob-link">Blog IA</a>
+    <a href="../skills.html" class="mob-link mob-link--gold">Skills Claude</a>
+    <a href="https://videoboost.automatisationboost.com/vente.html" class="mob-link mob-link--gold">ShortForge</a>
+    <a href="../formation.html" class="mob-link mob-link--gold">Formation</a>
+    <a href="/#contact" class="mob-link">Audit gratuit</a>
+  </nav>
+</div>
+
+<section class="res-page">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../ressources.html">Ressources</a><span>/</span>12 mots de rendu 3D à donner à Claude
+    </div>
+
+    <div class="page-badge">▶ Vidéo · 41s</div>
+    <h1 class="page-title">Les <span>12 mots de rendu</span> à donner à Claude pour ta 3D</h1>
+    <div class="page-meta">
+      <span>Claude Code</span>
+      <span>·</span>
+      <span>Three.js & 3D</span>
+      <span>·</span>
+      <span>Niveau intermédiaire</span>
+    </div>
+
+    <div class="content-block">
+      <p>« Rends ma 3D réaliste » laisse Claude deviner. Un mot technique lui dit <strong style="color:var(--text)">quoi construire</strong>. Voici les douze mots de la vidéo, dans l’ordre où je les demande, avec le prompt prêt à coller, l’équivalent Blender en une ligne et le coût pour la machine.</p>
+      <p>La case créole de la vidéo est une scène Three.js écrite en code avec Claude, sans image générée. Plusieurs effets sont des <strong style="color:var(--text)">imitations temps réel</strong> : c’est dit à chaque fois.</p>
+
+      <div class="tip-box">
+        <div class="tip-label">La règle : un seul à la fois</div>
+        <p>Colle un prompt, regarde le résultat, puis seulement le suivant. Quand trois effets arrivent ensemble, tu ne sais plus lequel abîme l’image.</p>
+      </div>
+
+      <h2>Prompt de départ</h2>
+      <div class="code-block">Crée une scène Three.js simple (sol en planches, table, tabourets, petite
+façade, plan d’eau) avec des couleurs à plat et une lumière blanche.
+Aucun effet pour l’instant. Ajoute un interrupteur par effet que je te
+demanderai ensuite, pour comparer avant et après.</div>
+
+      <h2>1. Bruit procédural</h2>
+      <p>La matière n’est plus lisse : grain, taches, variations.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute du bruit procédural à tous les matériaux de ma scène Three.js : injecte avec material.onBeforeCompile un fbm calculé sur la position monde qui module diffuseColor (grosses taches + grain fin). Pas de texture image. Expose un uniform uNoise entre 0 et 1 pour comparer avant et après.</div>
+      <ul>
+        <li><strong>Blender</strong> : Noise Texture + ColorRamp multipliés sur la Base Color.</li>
+        <li><strong>Coût</strong> : Faible : quelques calculs par pixel.</li>
+      </ul>
+
+      <h2>2. Normal mapping</h2>
+      <p>Les joints et les rainures prennent la lumière, sans un triangle de plus.</p>
+      <div class="code-block" style="white-space:pre-wrap">Génère en code une normal map pour le plancher (DataTexture calculée depuis une carte de hauteur : joints entre planches, fil du bois, clous), branche-la sur normalMap du MeshStandardMaterial et règle normalScale. Garde une lumière directionnelle rasante pour que le relief se lise. Uniquement la normal map, rien d’autre.</div>
+      <ul>
+        <li><strong>Blender</strong> : Nœud Normal Map (ou Bump) sur l’entrée Normal du Principled BSDF.</li>
+        <li><strong>Coût</strong> : Faible : une lecture de texture.</li>
+      </ul>
+
+      <h2>3. Roughness map</h2>
+      <p>Des flaques brillantes au milieu du bois mat.</p>
+      <div class="code-block" style="white-space:pre-wrap">Crée en canvas un masque de flaques et utilise-le pour faire varier roughnessFactor sur le sol : 0.85 sur le bois sec, 0.03 dans les flaques. Assombris aussi la couleur dans les zones mouillées et donne au matériau une envMap pour que l’eau ait quelque chose à refléter.</div>
+      <ul>
+        <li><strong>Blender</strong> : Image ou bruit en noir et blanc sur l’entrée Roughness.</li>
+        <li><strong>Coût</strong> : Faible, mais il faut un environnement à refléter.</li>
+      </ul>
+
+      <h2>4. Occlusion ambiante</h2>
+      <p>Les recoins et les pieds de meubles s’assombrissent.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute une occlusion ambiante en screen space avec EffectComposer et GTAOPass (three/addons). Règle radius, thickness et samples pour ma scène, expose blendIntensity, et montre-moi la passe AO seule pour que je vérifie qu’elle n’assombrit que les contacts.</div>
+      <ul>
+        <li><strong>Blender</strong> : Eevee : activer Ambient Occlusion / Raytracing. Cycles : c’est déjà calculé.</li>
+        <li><strong>Coût</strong> : Moyen à élevé : une passe plein écran de plus, à baisser sur mobile.</li>
+      </ul>
+
+      <h2>5. Ombres douces</h2>
+      <p>Les tabourets ne flottent plus.</p>
+      <div class="code-block" style="white-space:pre-wrap">Active des ombres douces : renderer.shadowMap.type = THREE.PCFShadowMap, une DirectionalLight avec castShadow, shadow.mapSize 2048, shadow.radius 4, et un cadrage de shadow.camera ajusté à la scène (appelle updateProjectionMatrix après). Place la lumière assez haute pour que les ombres soient visibles et vérifie les pieds des meubles sur une capture.</div>
+      <ul>
+        <li><strong>Blender</strong> : Augmenter l’Angle de la lumière Sun (ou la taille d’une Area Light).</li>
+        <li><strong>Coût</strong> : Moyen : la scène est rendue une fois de plus par lumière avec ombre.</li>
+      </ul>
+
+      <h2>6. Subsurface scattering</h2>
+      <p>La lumière traverse le papier des lampions.</p>
+      <div class="code-block" style="white-space:pre-wrap">Imite un subsurface scattering sur les lampions avec un shader : émission de la couleur du papier, plus forte quand la surface fait face à la caméra, avec des nervures horizontales. Commente dans le code que c’est une imitation temps réel et non une vraie diffusion sous la surface.</div>
+      <ul>
+        <li><strong>Blender</strong> : Principled BSDF : Subsurface Weight (Cycles), ou Translucent BSDF pour le papier.</li>
+        <li><strong>Coût</strong> : Faible en imitation ; élevé en vraie diffusion.</li>
+      </ul>
+
+      <h2>7. Réflexion planaire</h2>
+      <p>La case se reflète dans le bassin.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute une réflexion planaire sur l’eau : rends la scène avec une caméra miroir sous le plan d’eau dans un WebGLRenderTarget à demi-résolution (avec un clipping plane), puis projette la texture sur l’eau avec une légère distorsion par des vagues et un poids de Fresnel.</div>
+      <ul>
+        <li><strong>Blender</strong> : Eevee : Light Probe de type Plane. Cycles : matériau glossy, c’est natif.</li>
+        <li><strong>Coût</strong> : Élevé : la scène est dessinée deux fois.</li>
+      </ul>
+
+      <h2>8. Caustiques</h2>
+      <p>Des réseaux de lumière ondulent sur les galets.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute des caustiques animées sur tout ce qui est sous le niveau de l’eau : un motif de Voronoï déformé, calculé dans le shader depuis la position monde (x, z) et le temps, ajouté en émission avec un fondu juste sous la surface. Précise que c’est une imitation.</div>
+      <ul>
+        <li><strong>Blender</strong> : Voronoi Texture animée branchée sur une lumière ou une émission.</li>
+        <li><strong>Coût</strong> : Faible à moyen en imitation.</li>
+      </ul>
+
+      <h2>9. Rim light de Fresnel</h2>
+      <p>Les silhouettes se détachent du fond.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute un rim light de Fresnel : pow(1 - dot(normale, direction de vue), 2.6) multiplié par une couleur violette ou or, ajouté à la lumière sortante de tous les matériaux, avec une force plus grande sur le personnage principal.</div>
+      <ul>
+        <li><strong>Blender</strong> : Nœud Layer Weight (Facing) ou Fresnel vers une Emission.</li>
+        <li><strong>Coût</strong> : Faible.</li>
+      </ul>
+
+      <h2>10. Brouillard volumétrique</h2>
+      <p>Les toits du fond reculent, les lampes font un halo.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute un brouillard volumétrique analytique dans le shader : densité qui dépend de la distance et de la hauteur, volutes animées par du bruit, et in-scattering autour des 4 lumières principales (intégrale 1/d² le long du rayon). Pas de raymarching.</div>
+      <ul>
+        <li><strong>Blender</strong> : Cube avec un Principled Volume, ou Volume dans le World.</li>
+        <li><strong>Coût</strong> : Faible en analytique ; très élevé en raymarching.</li>
+      </ul>
+
+      <h2>11. Bloom émissif</h2>
+      <p>Le néon déborde dans la nuit.</p>
+      <div class="code-block" style="white-space:pre-wrap">Ajoute un bloom avec UnrealBloomPass : seuil au-dessus de 1 pour que seules les surfaces émissives (néon, fenêtres, lampions) débordent. Rends en HalfFloat, et montre-moi l’image avec et sans : rien d’autre que les sources ne doit baver.</div>
+      <ul>
+        <li><strong>Blender</strong> : Compositing : nœud Glare en mode Bloom.</li>
+        <li><strong>Coût</strong> : Moyen : plusieurs passes de flou.</li>
+      </ul>
+
+      <h2>12. Tone mapping ACES</h2>
+      <p>Les hautes lumières ne brûlent plus, les contrastes se tiennent.</p>
+      <div class="code-block" style="white-space:pre-wrap">Applique un tone mapping ACES Filmic en toute dernière passe (renderer.toneMapping ou OutputPass), règle l’exposition, puis montre-moi un volet avant et après sur la même image. Ne l’applique pas deux fois.</div>
+      <ul>
+        <li><strong>Blender</strong> : Render Properties > Color Management > View Transform (AgX ou Filmic ; ACES via OCIO).</li>
+        <li><strong>Coût</strong> : Négligeable.</li>
+      </ul>
+
+      <h2>Les pièges rencontrés en fabriquant la vidéo</h2>
+      <div class="tip-box">
+        <div class="tip-label">Ombres activées, mais invisibles</div>
+        <p>Tout était bien réglé (carte d’ombre créée, <code>castShadow</code> à vrai) et pourtant aucune ombre à l’écran. Le soleil était trop rasant : l’effet se noyait dans les lumières d’appoint. En le remontant, les ombres sont apparues sous les tabourets. Ne crois jamais « c’est activé » : compare deux captures, avec et sans.</p>
+      </div>
+      <div class="tip-box">
+        <div class="tip-label">Une image délavée qui vient de l’environnement</div>
+        <p>Avec <code>scene.environment</code>, baisser <code>envMapIntensity</code> sur un matériau ne change rien : il faut <code>scene.environmentIntensity</code>. Tant que l’environnement éclairait tout à pleine puissance, la nuit ressemblait à un brouillard rose. <code>envMapIntensity</code> ne s’applique qu’au matériau qui a sa propre <code>envMap</code>.</p>
+      </div>
+
+      <h2>Ce à quoi t’attendre</h2>
+      <ul>
+        <li>Les effets 1, 2, 3, 6, 8, 9, 10 et 12 sont légers.</li>
+        <li>Les effets 4, 5, 7 et 11 coûtent le plus : sur téléphone, réduis leur résolution ou coupe-les.</li>
+        <li>Le rendu reste stylisé : ces mots rendent une scène crédible, pas photographique.</li>
+      </ul>
+
+      <a href="https://threejs.org/examples/" target="_blank" rel="noopener" class="source-cta">Voir les exemples officiels Three.js</a>
+    </div>
+
+    <a href="../ressources.html" class="nav-back">← Retour aux ressources</a>
+  </div>
+</section>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 20));
+</script>
+<script src="/assets/js/email-valide.js?v=20261007a" defer></script>
+<script src="../assets/js/lead-popup.js?v=20261007a" defer></script>
+<script src="../assets/js/nav.js" defer></script>
+<script src="/assets/js/theme.js?v=20260717n" defer></script>
+</body>
+</html>
